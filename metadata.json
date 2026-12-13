@@ -1,0 +1,6 @@
+{
+  "name": "DJ STUDIO PRO",
+  "description": "Dual Deck Audio Engine with 2-channel mixer, 3-band EQ, real-time waveforms, auto-loop, hot cues, master FX, sampler pads, automix, and mix recording.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
